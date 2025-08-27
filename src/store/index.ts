@@ -11,9 +11,7 @@ const state = proxy({
     '#353934',
     'cyan',
   ],
-  decals: ['react', 'three2', 'pmndrs'],
-  selectedColor: '#EFBD4E',
-  selectedDecal: 'three2',
+  selectedColor: '#ccc',
 })
 
 export { state }
